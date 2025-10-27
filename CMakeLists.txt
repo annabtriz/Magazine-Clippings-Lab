@@ -15,7 +15,6 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(factorial_test tests/factorial_test.cpp src/factorial.cpp)
-add_executable(main main.cpp src/factorial.cpp)
+add_executable(ramsonNote_test tests/ramsonNote_test.cpp src/ramsonNote.cpp)
 
-target_link_libraries(factorial_test PRIVATE Catch2::Catch2WithMain)
+target_link_libraries(ramsonNote_test PRIVATE Catch2::Catch2WithMain)
